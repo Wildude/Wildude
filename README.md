@@ -1,6 +1,6 @@
 ![662806](https://github.com/Wildude/Wildude/assets/122345410/390e1107-6ab7-4fc6-a643-ddca607276df)
 ## Hey 👋, I am Firaol Dereje
-### I am a 3rd year Computer science student in AAU
+### I am a 4th year Computer science student in AAU
 ### I am a good C/C++ and Java programmer
 - 🔭 I’m currently working on:
   - [`LWJGL (A Java graphics library)`](https://github.com/Wildude/LWJGL-Repo)
